@@ -66,3 +66,24 @@ Specify a license (e.g., MIT) in LICENSE file.
 
 ## Contact
 Open issues for bugs or feature requests.
+
+## Fly.io Deployment
+This project is ready to deploy on Fly.io using the included `Dockerfile`.
+
+Prerequisites: install `flyctl` and be logged in (`fly auth login`).
+
+Quick deploy (from project root):
+```bash
+# interactive app creation (sets regions/org). If app exists, skip this step.
+fly launch --name online-tic-tac-toe --no-deploy
+
+# deploy the current code
+fly deploy
+
+# open the deployed app in a browser
+fly open
+```
+
+Notes:
+- `fly.toml` is provided as a minimal template; `fly launch` may update it.
+- Fly supports WebSockets and long‑lived connections, so Socket.IO will work without extra configuration.

@@ -1,0 +1,4 @@
+app = "online-tic-tac-toe"
+
+[env]
+PORT = "3000"
