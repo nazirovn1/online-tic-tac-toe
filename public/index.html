@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="lobby">
+    <h1>Online Tic-Tac-Toe</h1>
+    <button id="btn-create">Create Room</button>
+    <div>
+      <input id="input-room" placeholder="Room code" maxlength="6" />
+      <button id="btn-join">Join Room</button>
+    </div>
+    <div id="error" class="hidden"></div>
+  </div>
+
+  <div id="game" class="hidden">
+    <div id="status"></div>
+    <div id="board" class="board"></div>
+    <div id="chat-container">
+      <div id="chat-log"></div>
+      <input id="chat-input" placeholder="Type a message..." />
+    </div>
+    <button id="btn-rematch" class="hidden">Rematch</button>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

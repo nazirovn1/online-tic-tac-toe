@@ -24,11 +24,13 @@ npm install
 
 ### Run (development)
 ```bash
-npm run dev
+npm run dev    # requires nodemon (installed as dev dependency)
 # or
-npm start
+npm start      # runs the built-in server
 ```
-Default server runs on http://localhost:3000 (configurable).
+Default server runs on http://localhost:3000 (configurable via PORT environment variable).
+
+You can also execute the unit tests with `npm test` (a simple mocha-like check for game logic).
 
 ## Usage
 - Open the app in a browser.
@@ -43,9 +45,9 @@ Default server runs on http://localhost:3000 (configurable).
 - The server enforces move validity and declares the result.
 
 ## Configuration
-- PORT — server port (default 3000)
-- MAX_PLAYERS_PER_ROOM — usually 2
-- Optional: environment variables for hosting (e.g., SOCKET_URL)
+- `PORT` — server port (default `3000`)
+- `MAX_PLAYERS_PER_ROOM` — maximum players allowed in a room (default `2`)
+- You can set other environment variables when deploying (for example a custom `SOCKET_URL` or logging options).
 
 ## Testing
 - Unit tests: `npm test`
